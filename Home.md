@@ -55,5 +55,16 @@ tos -> acc2        cancel         rejected        50
 
 acc1 -> tos        canceled    canceled        100
 acc2 -> tos        canceled     canceled        50
+```
 
+
+Transaction state transfer model
+```
+- -> in_progress
+- -> rejected
+
+in_progress -> rejected
+in_progress -> commited
+
+rejected -> canceled
 ```
